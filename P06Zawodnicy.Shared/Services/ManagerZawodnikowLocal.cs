@@ -186,5 +186,10 @@ namespace P06Zawodnicy.Shared.Services
         {
             throw new NotImplementedException();
         }
+
+        public Zawodnik PodajZawodnika(int v)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

@@ -19,5 +19,6 @@ namespace P06Zawodnicy.Shared.Services
         Zawodnik[] PodajZawodnikow(string kraj);
 
         GrupaKraju[] PodajSredniWzrostDlaKazdegoKraju();
+        Zawodnik PodajZawodnika(int v);
     }
 }

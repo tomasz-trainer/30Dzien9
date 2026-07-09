@@ -135,5 +135,12 @@ namespace P06Zawodnicy.Shared.Services
                     SredniWzrost = x.Average(y=>y.Wzrost)
                 }).ToArray();
         }
+
+        public Zawodnik PodajZawodnika(int id)
+        {
+            var z = new ModelBazyDataContext()
+                .ZawodnikDb.FirstOrDefault(x => x.Id_zawodnika == id);
+            return mapujZawodnikow(z).FirstOrDefault();
+        }
     }
 }

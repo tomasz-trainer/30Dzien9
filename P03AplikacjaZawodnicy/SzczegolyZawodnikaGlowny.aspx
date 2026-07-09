@@ -53,7 +53,7 @@
                           <asp:TextBox ID="txtWzrost"  CssClass="form-control" runat="server"></asp:TextBox>
                       </div>
                     </div>
-                    <div class="col-md-6 px-1">
+                    <div class="col-md-6 pl-1">
                       <div class="form-group">
                         <label>Waga</label>
                           <asp:TextBox ID="txtWaga"  CssClass="form-control" runat="server"></asp:TextBox>
