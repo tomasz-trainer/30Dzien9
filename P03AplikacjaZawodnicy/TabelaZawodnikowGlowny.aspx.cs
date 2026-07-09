@@ -15,6 +15,15 @@ namespace P03AplikacjaZawodnicy
         protected void Page_Load(object sender, EventArgs e)
         {
             IManagerZawodnikow mz = new ManagerZawodnikowLINQ();
+            // usuwanie
+            string idUsuwanegoStr = Request["idUsuwanego"];
+            if (!string.IsNullOrEmpty(idUsuwanegoStr))
+            {
+                int idUsuwanego = Convert.ToInt32(idUsuwanegoStr);
+                mz.Usun(new Zawodnik() { Id_zawodnika = idUsuwanego});
+            }
+
+           
             Zawodnicy = mz.WczytajZawodnikow();
         }
     }
