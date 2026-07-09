@@ -13,5 +13,14 @@ namespace P01AplikacjaWebowaWstep
         {
 
         }
+
+        protected void btnPolicz_Click(object sender, EventArgs e)
+        {
+            int a = Convert.ToInt32(txtLiczba1.Text);
+            int b = Convert.ToInt32(txtLiczba2.Text);
+            int c = a + b;
+
+            lblWynik.Text = c.ToString();
+        }
     }
 }

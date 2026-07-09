@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="P01AplikacjaWebowaWstep/P01AplikacjaWebowaWstep.csproj" />
+  <Project Path="P06Zawodnicy.Shared/P06Zawodnicy.Shared.csproj" />
+  <Project Path="P08PolaczenieZBaza/P08PolaczenieZBaza.csproj" />
 </Solution>

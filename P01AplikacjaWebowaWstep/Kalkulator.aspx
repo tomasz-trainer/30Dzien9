@@ -17,7 +17,7 @@
          <asp:TextBox ID="txtLiczba2" runat="server"></asp:TextBox>
 
           <br />
-          <asp:Button ID="btnPolicz" runat="server" Text="Policz" />
+          <asp:Button ID="btnPolicz" OnClick="btnPolicz_Click" runat="server" Text="Policz" />
 
            <p>Wynik</p>
            <asp:Label ID="lblWynik" runat="server" Text="Label"></asp:Label>
