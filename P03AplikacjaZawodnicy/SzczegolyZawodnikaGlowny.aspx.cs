@@ -67,7 +67,7 @@ namespace P03AplikacjaZawodnicy
                 mz.Edytuj(zawodnik);
             }
 
-            Response.Redirect("TabelaZawodnikowGlowny.aspx");
+            Response.Redirect($"TabelaZawodnikowGlowny.aspx?podswietlonyId={zawodnik.Id_zawodnika}");
 
         }
     }
