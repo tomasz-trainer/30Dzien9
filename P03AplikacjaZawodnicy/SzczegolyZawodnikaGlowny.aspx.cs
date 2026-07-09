@@ -11,6 +11,15 @@ namespace P03AplikacjaZawodnicy
 {
     public partial class SzczegolyZawodnikaGlowny : System.Web.UI.Page
     {
+        enum TrybOperacji
+        {
+            Tworzenie,
+            Edycja
+        }
+
+        private TrybOperacji trybOperacji => string.IsNullOrEmpty(Request["id"]) ? TrybOperacji.Tworzenie : TrybOperacji.Edycja;
+
+
         protected void Page_Load(object sender, EventArgs e)
         {
             string idStr = Request["id"];
@@ -38,7 +47,7 @@ namespace P03AplikacjaZawodnicy
         protected void btnZapisz_Click(object sender, EventArgs e)
         {
             Zawodnik zawodnik = new Zawodnik();
-            zawodnik.Id_zawodnika = Convert.ToInt32(txtId.Text);
+           
             zawodnik.Imie = txtImie.Text;
             zawodnik.Nazwisko = txtNazwisko.Text;
             zawodnik.Kraj = txtKraj.Text;
@@ -47,7 +56,16 @@ namespace P03AplikacjaZawodnicy
             zawodnik.Wzrost = Convert.ToInt32(txtWzrost.Text);
 
             IManagerZawodnikow mz = new ManagerZawodnikowLINQ();
-            mz.Edytuj(zawodnik);
+
+            if (trybOperacji == TrybOperacji.Tworzenie)
+            {
+                mz.Dodaj(zawodnik);
+            }
+            else if (trybOperacji == TrybOperacji.Edycja)
+            {
+                zawodnik.Id_zawodnika = Convert.ToInt32(txtId.Text);
+                mz.Edytuj(zawodnik);
+            }
 
             Response.Redirect("TabelaZawodnikowGlowny.aspx");
 
