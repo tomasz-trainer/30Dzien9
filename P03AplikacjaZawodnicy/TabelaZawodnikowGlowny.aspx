@@ -6,8 +6,11 @@
           <div class="col-md-12">
             <div class="card">
               <div class="card-header">
-                <h4 class="card-title"> Simple Table</h4>
+                <h4 class="card-title"> Zawodnicy</h4>
               </div>
+
+                 <a style="padding-left:15px" href="SzczegolyZawodnikaGlowny.aspx">Stworz nowy rekord</a>
+
               <div class="card-body">
                 <div class="table-responsive">
                    <table class="table">
@@ -29,6 +32,9 @@
         </th>
    </thead>
    <tbody>
+
+
+
             <%
                 foreach (var z in Zawodnicy)
                 {   
